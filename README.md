@@ -96,18 +96,6 @@ Explored unsupervised learning techniques and compared partition-based and hiera
 - **Decision Tree Visualization:** Graphviz
 - **Environment:** Jupyter Notebook
 
-## Project Structure
-
-```text
-Machine-Learning/
-│
-├── lab_1.ipynb
-├── lab_2.ipynb
-├── lab_3.ipynb
-├── lab_4.ipynb
-├── lab_5.ipynb
-└── README.md
-```
 
 ## How to Run
 
